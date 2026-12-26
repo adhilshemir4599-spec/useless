@@ -6,7 +6,7 @@ Team Name:Asthec
 
 ## Team Members
 
-**Team Lead:** Thoufeek T - Carmel College of Engineering and Technology, Alappuzha  
+**Member 1:** Thoufeek T - Carmel College of Engineering and Technology, Alappuzha  
 **Member 2:** Adhil Shemir - Carmel College of Engineering and Technology, Alappuzha  
  
 
